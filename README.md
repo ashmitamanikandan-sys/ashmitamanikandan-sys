@@ -16,7 +16,7 @@
 
 I like understanding how systems work, spotting problems, and turning ideas into something useful.
 
-I’m exploring computer science through building, research, and experimentation — especially in areas where technology can be made smarter, safer, and more intuitive.
+I’m exploring computer science through building, research, and experimentation especially in areas where technology can be made smarter, safer, and more intuitive.
 
 ---
 
