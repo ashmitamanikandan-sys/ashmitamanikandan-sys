@@ -1,10 +1,10 @@
 <div align="center">
-<img src="assets/hero.svg" width="100%" alt="Ashmita — design, creativity and technology; generative midnight bloom" />
+<img src="assets/hero.svg" width="100%" alt="Ashmita — design, creativity and technology; pink ASCII petals and green leaves" />
 </div>
 
 ## A little about me
 
-I'm a student and creative technologist from India. I'm drawn to the places where design, creativity and computer science overlap. I enjoy taking complicated ideas and turning them into experiences that feel intuitive, expressive and useful.
+I'm a student from India who loves the intersection of design, creativity and computer science. I'm interested in how things work, but equally in how they look, feel and make people think.
 
 I explore AI, cybersecurity, human–computer interaction and computational art through building, research and experimentation. I'm still learning, and that's part of the appeal.
 
@@ -27,12 +27,16 @@ I explore AI, cybersecurity, human–computer interaction and computational art 
 
 <img src="assets/pisces.svg" width="100%" alt="Stylized Pisces-inspired constellation linking AI, data science, cybersecurity, privacy, systems, robotics, creative coding, HCI, web design and literature" />
 
+<img src="assets/divider.svg" width="100%" alt="Scattered pink petals and green leaves" />
+
 ## In the making
 
 **Building** design-led software and interactive learning experiences.  
 **Exploring** AI, cybersecurity, quantum computing and creative coding.  
 **Learning with** Python, C++, JavaScript, HTML/CSS, Git, GitHub and Figma.  
 **Community** Hack Club · TryHackMe · open-source learning and contributions.
+
+<img src="assets/divider.svg" width="100%" alt="Scattered petals" />
 
 ## A trace of activity
 
