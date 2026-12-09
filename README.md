@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/hero.svg" width="100%" alt="Ashmita — design, creativity and technology; pink ASCII petals and green leaves" />
+<img src="assets/bloom-hero.svg" width="100%" alt="Ashmita — design, creativity and technology; individual blooming ASCII lilies, pink petals and green leaves" />
 </div>
 
 ## A little about me
@@ -8,7 +8,7 @@ I'm a student from India who loves the intersection of design, creativity and co
 
 I explore AI, cybersecurity, human–computer interaction and computational art through building, research and experimentation. I'm still learning, and that's part of the appeal.
 
-<img src="assets/divider.svg" width="100%" alt="Curiosity is a form of creation" />
+<img src="assets/bloom-divider.svg" width="100%" alt="Curiosity is a form of creation" />
 
 ## Selected work · four experiments in possibility
 
@@ -27,7 +27,7 @@ I explore AI, cybersecurity, human–computer interaction and computational art 
 
 <img src="assets/pisces.svg" width="100%" alt="Stylized Pisces-inspired constellation linking AI, data science, cybersecurity, privacy, systems, robotics, creative coding, HCI, web design and literature" />
 
-<img src="assets/divider.svg" width="100%" alt="Scattered pink petals and green leaves" />
+<img src="assets/bloom-divider.svg" width="100%" alt="Scattered pink petals and green leaves" />
 
 ## In the making
 
@@ -36,7 +36,7 @@ I explore AI, cybersecurity, human–computer interaction and computational art 
 **Learning with** Python, C++, JavaScript, HTML/CSS, Git, GitHub and Figma.  
 **Community** Hack Club · TryHackMe · open-source learning and contributions.
 
-<img src="assets/divider.svg" width="100%" alt="Scattered petals" />
+<img src="assets/bloom-divider.svg" width="100%" alt="Scattered petals" />
 
 ## A trace of activity
 
