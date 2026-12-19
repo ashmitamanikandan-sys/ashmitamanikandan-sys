@@ -1,6 +1,4 @@
-<div align="center">
-individual blooming ASCII lilies, pink petals and green leaves" />
-</div>
+
 
 ## A little about me
 
