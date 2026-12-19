@@ -34,7 +34,6 @@ I explore AI, cybersecurity, human–computer interaction and computational art 
 **Learning with** Python, C++, JavaScript, HTML/CSS, Git, GitHub and Figma.  
 **Community** Hack Club · TryHackMe · open-source learning and contributions.
 
-<img src="assets/bloom-divider.svg" width="100%" alt="Scattered petals" />
 
 ## A trace of activity
 
