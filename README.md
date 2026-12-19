@@ -8,7 +8,7 @@ I'm a student from India who loves the intersection of design, creativity and co
 
 I explore AI, cybersecurity, human–computer interaction and computational art through building, research and experimentation. I'm still learning, and that's part of the appeal.
 
-<img src="assets/bloom-divider.svg" width="100%" alt="Curiosity is a form of creation" />
+
 
 ## Selected work · four experiments in possibility
 
