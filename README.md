@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/bloom-hero.svg" width="100%" alt="Ashmita — design, creativity and technology; individual blooming ASCII lilies, pink petals and green leaves" />
+individual blooming ASCII lilies, pink petals and green leaves" />
 </div>
 
 ## A little about me
@@ -23,11 +23,11 @@ I explore AI, cybersecurity, human–computer interaction and computational art 
 
 <sub>Also in the archive: [for-you.](https://github.com/ashmitamanikandan-sys/for-you.) — a procedural ASCII bloom; [LockIn](https://github.com/ashmitamanikandan-sys/LockIn) — a focus environment; [CrowdSense](https://github.com/ashmitamanikandan-sys/crowdsense) — a crowd-intelligence concept.</sub>
 
-## Pisces · an atlas of interests
+##  an atlas of interests
 
 <img src="assets/pisces.svg" width="100%" alt="Stylized Pisces-inspired constellation linking AI, data science, cybersecurity, privacy, systems, robotics, creative coding, HCI, web design and literature" />
 
-<img src="assets/bloom-divider.svg" width="100%" alt="Scattered pink petals and green leaves" />
+
 
 ## In the making
 
